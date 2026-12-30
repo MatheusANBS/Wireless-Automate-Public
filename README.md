@@ -55,6 +55,17 @@ A Chest and a piece of leather make a **Backpack**: the same Chest, with the sam
 
 A **Collector** picks up items the moment they fall, up to 64 blocks away. Set its range and filter, and link it to a Router to send everything home. The game tells it when something falls, so it does not keep scanning the world and stays light even around big farms.
 
+## Drafting Table
+
+![A Moon Base turning in 3D on the Drafting Table screen, and then being built in the world from the ground up](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/drafting.webp)
+
+A **Drafting Table** builds a whole structure from a file. Drop `.nbt`, `.schem` or `.litematic` files in the `schematics` folder, turn and zoom the model on the screen, pick the place, and press **Build**.
+
+- **It only charges the blocks it uses**, taken from the chests touching it. No energy and no fuel. In Creative it is free.
+- **Big builds are fine:** 220 thousand blocks go up in about 30 seconds, with a time limit per tick.
+- **Undo** puts back what was there and returns the blocks to the chests.
+- **Copy** any building from your world into a new file.
+
 ## Tiers
 
 ![The five Routers side by side, from Basic to Ultimate](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/tiers.webp)
