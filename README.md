@@ -36,7 +36,7 @@ Filter by item, tag, mod, name, enchantment, durability, or any data from any mo
 
 ![The Chest screen: Redstone and Diamonds being packed into blocks, and an Iron Pickaxe being crafted](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/chest.webp)
 
-One Chest holds any number of item types, and its filter also works on pipes from other mods. Two upgrades fit any tier:
+One Chest holds any number of item types, and its filter also works on pipes from other mods. Two upgrades fit any tier, and you can take them out or just hide their panels:
 
 - **Crafting:** a crafting table that uses what the Chest holds. Works with the JEI **+** button.
 - **Compacting:** click the form you want, like nugget, ingot or block, and the Chest packs or opens everything to match. It reads the game's recipes, so blocks from other mods work too.
