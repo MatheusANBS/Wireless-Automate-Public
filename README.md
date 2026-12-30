@@ -39,6 +39,18 @@ One Chest holds any number of item types, and its filter also works on pipes fro
 
 There is also a **Tank** for fluids and a **Battery** for energy.
 
+## Backpack
+
+![A Backpack being opened with a key, placed on the floor, opened again and picked up](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/backpack.webp)
+
+A Chest and a piece of leather make a **Backpack**: the same Chest, with the same room and upgrades, to carry with you. Open it with a key (**B**), or sneak and right-click to put it on the floor. With [Curios](https://github.com/TheIllusiveC4/Curios), it goes on your back.
+
+## Collector
+
+![An Ultimate Collector between four small farms: each harvest flies into it and changes its color](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/collector.webp)
+
+A **Collector** picks up items the moment they fall, up to 64 blocks away. Set its range and filter, and link it to a Router to send everything home. The game tells it when something falls, so it does not keep scanning the world and stays light even around big farms.
+
 ## Tiers
 
 ![The five Routers side by side, from Basic to Ultimate](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/tiers.webp)
