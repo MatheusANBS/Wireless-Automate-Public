@@ -20,7 +20,11 @@ Sides on the same network trade with each other, even between different Routers.
 
 ![The Router screen: a Furnace in 3D, with one side being set to receive from a network](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/router-screen.webp)
 
-Machines of the same type share one setup, so 40 Furnaces are one line on the list. Groups let some of them do something else, and the search finds any machine and points at it in the world.
+Machines of the same type share one setup, so 40 Furnaces are one line on the list. The search finds any machine and points at it in the world.
+
+![Machines being dragged into groups on the Router screen, and then networks on the Network Tablet](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/groups.webp)
+
+Drag machines into **groups**, one by one or the whole type at once, to let some of them do something else. Networks go into groups the same way, on the Network Tablet.
 
 ## Filters
 
