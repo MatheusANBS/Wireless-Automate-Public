@@ -20,7 +20,11 @@ Sides on the same network trade with each other, even between different Routers.
 
 ![The Router screen: a Furnace in 3D, with one side being set to receive from a network](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/router-screen.webp)
 
-Machines of the same type share one setup, so 40 Furnaces are one line on the list. Any of them can be split off, to do something else. A chest that already has things inside waits for you, so nothing leaves it by surprise. The search finds any machine and points at it in the world.
+Machines of the same type share one setup, so 40 Furnaces are one line on the list. The search finds any machine and points at it in the world.
+
+![A Linker clicking a full Barrel, which waits on a line of its own until it gets a network, and then one Furnace being split off from five others](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/splitting.webp)
+
+Any machine can be **split off** from the others like it, to do something else. A chest that already has things inside waits for you, so nothing leaves it by surprise.
 
 ![Machines being dragged into groups on the Router screen, and then networks on the Network Tablet](https://raw.githubusercontent.com/MatheusANBS/Wireless-Automate-Public/main/media/groups.webp)
 
